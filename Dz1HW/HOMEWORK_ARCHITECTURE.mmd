@@ -1,0 +1,13 @@
+flowchart LR
+
+Program --> OrderService
+
+OrderService --> IOrderParser
+OrderService --> IOrderPrinter
+OrderService --> IEventBus
+
+IOrderParser --> JsonParser
+IOrderPrinter --> ConsolePrinter
+
+IEventBus --> UI
+IEventBus --> Logger
